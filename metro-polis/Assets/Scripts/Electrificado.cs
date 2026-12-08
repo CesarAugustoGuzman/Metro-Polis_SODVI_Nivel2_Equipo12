@@ -12,5 +12,10 @@ public class Electrificado : MonoBehaviour
             // Activamos la pantalla de perdida
             control.Perdiste();
         }
+        // Si alguno de los enemigos cae en el suelo electrificado, entonces muere
+        if (!(gameObject.CompareTag("Multitud") || gameObject.CompareTag("Rata") || gameObject.CompareTag("Cucaracha")) &&(collision.gameObject.CompareTag("Multitud") || collision.gameObject.CompareTag("Rata")|| collision.gameObject.CompareTag("Cucaracha")))
+        {
+            Destroy(collision.gameObject);
+        }
     }
 }

@@ -19,6 +19,8 @@ public class MovimientoEnemigos : MonoBehaviour
     Vector3 posicionInicial;
     // Variable que contiene la posicion del jugador
     public Transform Player;
+    //Variable que ayuda a que una vez detectado el jugador se mueva perpetuamente el enemigo
+    private bool detectado=false;
     void Start()
     {
         //Obtenemos el rigidbody del personaje
@@ -59,20 +61,27 @@ public class MovimientoEnemigos : MonoBehaviour
     }
     private void DetectorProta()
     {
-        //Punto desde el cual se detecta al personaje por la derecha
-        float puntoA= posicionInicial.x+distancia;
-        //Punto por el cual se detecta al personaje por la izquierda
-        float puntoB= posicionInicial.x-distancia;
-        //Si el personaje esta dentro del area de avanzar entonces se puede empezar a mover
-        if (puntoB<Player.position.x && Player.position.x<puntoA) 
-        { 
-            //Autorizamos el avance
-            avanza= true;
-        }
-        else //En caso contrario no se puede avanzar
+        // Si el personaje aun no ha sido detectado, entonces seguimos implementando el detector
+        if (!detectado)
         {
-            //Denegamos el avance
-            avanza= false;
+            //Punto desde el cual se detecta al personaje por la derecha
+            float puntoA = posicionInicial.x + distancia;
+            //Punto por el cual se detecta al personaje por la izquierda
+            float puntoB = posicionInicial.x - distancia;
+            //Si el personaje esta dentro del area de avanzar entonces se puede empezar a mover
+            if (puntoB < Player.position.x && Player.position.x < puntoA)
+            {
+                //Autorizamos el avance
+                avanza = true;
+                // Damos por detectado al personje
+                detectado = true;
+                //Lo anterior hara qu cuando lo detecte no vuelva a usar el algoritmo de deteccion
+            }
+            else //En caso contrario no se puede avanzar
+            {
+                //Denegamos el avance
+                avanza = false;
+            }
         }
     }
     private void MoveCucaracha()
