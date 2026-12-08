@@ -54,6 +54,17 @@ public class Player : MonoBehaviour
 
     void Update()
     {
+        //Primero verificamos si el personaje esta cayendo
+        if (rb.linearVelocityY < 0)
+        {
+            // Si esta cayendo, entonces aumentamos la escala gravitacional
+            rb.gravityScale = 9.81f;
+        }
+        else
+        {
+            //Si no esta cayendo, entonces la escala la mantenemos como estandar
+            rb.gravityScale = 1;
+        }
         //Primero analizamos si solo 1 o 2 estan tocando la pantalla
         if (Input.touchCount == 1)
         {

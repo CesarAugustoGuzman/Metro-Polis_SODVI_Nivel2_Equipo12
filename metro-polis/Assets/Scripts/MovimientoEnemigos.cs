@@ -168,10 +168,10 @@ public class MovimientoEnemigos : MonoBehaviour
         //Color de la circunferencia
         Gizmos.color = Color.red;
         //Dibujamos el radio
-        Gizmos.DrawWireSphere(posicionInicial,distancia);
+        Gizmos.DrawWireSphere(transform.position,distancia);
         // Color de la segunda circunferencia
         Gizmos.color= Color.green;
         //Dibujamos el segundo circulo
-        Gizmos.DrawWireSphere(posicionInicial, vecindad);
+        Gizmos.DrawWireSphere(transform.position, vecindad);
     }
 }
