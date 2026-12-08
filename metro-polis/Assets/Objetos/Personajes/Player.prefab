@@ -134,8 +134,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 99b4953cd88e0a24fbaa3a9451e7a591, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
-  veloMove: 5
-  veloSalto: 10
+  veloMove: 9
+  veloSalto: 7
   animador: {fileID: 6468637828742415217}
   cam1: {fileID: 0}
   auxPosition: {fileID: 0}

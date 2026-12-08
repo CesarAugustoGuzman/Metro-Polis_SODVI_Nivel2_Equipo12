@@ -719,6 +719,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 7083116593305576121, guid: a4a4027ce41b71d4e90c8abbe85c450f, type: 3}
+      propertyPath: cam1
+      value: 
+      objectReference: {fileID: 1403794950}
+    - target: {fileID: 7083116593305576121, guid: a4a4027ce41b71d4e90c8abbe85c450f, type: 3}
+      propertyPath: auxPosition
+      value: 
+      objectReference: {fileID: 424477327}
     - target: {fileID: 8962735670040330831, guid: a4a4027ce41b71d4e90c8abbe85c450f, type: 3}
       propertyPath: m_LocalScale.x
       value: 7.1908846
@@ -810,8 +818,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 424477328}
+  m_Children: []
   m_Father: {fileID: 37565530}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!66 &282550456
@@ -1080,7 +1087,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -12030,7 +12037,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 282550455}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &505427735
 GameObject:
@@ -14993,6 +15000,7 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1403794951}
+  - {fileID: 424477328}
   - {fileID: 1444494266}
   - {fileID: 37565530}
   - {fileID: 273532722}
