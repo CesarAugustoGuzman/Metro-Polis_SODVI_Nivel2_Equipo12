@@ -19,6 +19,8 @@ public class Control_Botones : MonoBehaviour
     private string sceneActual;
     // Variable que contiene el texto que identifica si estas en pausa o perdiste
     public TextMeshProUGUI idPausa;
+    // Script que contiene los comandos de guardado de puntos
+    public GuardarDatos guardado;
 
     private void Start()
     {
@@ -99,6 +101,18 @@ public class Control_Botones : MonoBehaviour
         BotonR.SetActive(false);
         // Cambiamos el texto del identificador
         idPausa.text = "Perdiste";
+
+    }
+    public void Ganaste()
+    {
+        // Cuando uno gana primero pausamos todo el juego
+        Pausa();
+        //Desactivamos el boton de reanudar
+        BotonR.SetActive(false);
+        //Cambiamos el titulo 
+        idPausa.text = "Ganaste";
+        //Finalmente guardamos los puntos obtenidos
+        guardado.GuardarData();
 
     }
     public void Nivel1()
