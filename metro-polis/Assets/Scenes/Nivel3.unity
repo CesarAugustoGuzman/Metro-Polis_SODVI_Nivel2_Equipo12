@@ -1098,7 +1098,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 7
 --- !u!19719996 &282550458
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -13895,6 +13895,7 @@ MonoBehaviour:
   BotonP: {fileID: 344199628}
   BotonR: {fileID: 2107975844}
   idPausa: {fileID: 1745293368}
+  guardado: {fileID: 0}
 --- !u!4 &1664694516
 Transform:
   m_ObjectHideFlags: 0
