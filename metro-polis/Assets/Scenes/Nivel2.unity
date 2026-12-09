@@ -1454,6 +1454,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Multitud (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 7733431754374942620, guid: 6f79d116b4979c341910ff8607df873b, type: 3}
+      propertyPath: control
+      value: 
+      objectReference: {fileID: 1914780678}
+    - target: {fileID: 7733431754374942620, guid: 6f79d116b4979c341910ff8607df873b, type: 3}
+      propertyPath: puntuacion
+      value: 
+      objectReference: {fileID: 1847947638}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7979,7 +7987,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 11
+  orthographic size: 7.44
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -8068,7 +8076,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ControlCamaras
   Player: {fileID: 467764670}
   veloCam: 0.025
-  desplazamiento: {x: 0, y: 5.16, z: 0}
+  desplazamiento: {x: 0, y: 5.16, z: -10}
   puntoReferencia: {fileID: 2127656241}
 --- !u!1001 &1209240259
 PrefabInstance:
