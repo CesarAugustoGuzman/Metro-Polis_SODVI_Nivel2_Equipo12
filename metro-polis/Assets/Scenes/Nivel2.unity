@@ -1402,6 +1402,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3693567704718523493, guid: 6f79d116b4979c341910ff8607df873b, type: 3}
+      propertyPath: control
+      value: 
+      objectReference: {fileID: 1914780678}
     - target: {fileID: 4595890998200786594, guid: 6f79d116b4979c341910ff8607df873b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 17.834679
@@ -7220,7 +7224,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 7
 --- !u!19719996 &968628009
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -7675,7 +7679,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 7
 --- !u!19719996 &1107745400
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -7975,7 +7979,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 11
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -7988,7 +7992,7 @@ Camera:
   m_AllowMSAA: 1
   m_AllowDynamicResolution: 0
   m_ForceIntoRT: 0
-  m_OcclusionCulling: 1
+  m_OcclusionCulling: 0
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
 --- !u!4 &1196496668
@@ -8064,7 +8068,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ControlCamaras
   Player: {fileID: 467764670}
   veloCam: 0.025
-  desplazamiento: {x: 0, y: 0, z: 0}
+  desplazamiento: {x: 0, y: 5.16, z: 0}
   puntoReferencia: {fileID: 2127656241}
 --- !u!1001 &1209240259
 PrefabInstance:
@@ -8716,6 +8720,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3693567704718523493, guid: 6f79d116b4979c341910ff8607df873b, type: 3}
+      propertyPath: control
+      value: 
+      objectReference: {fileID: 1914780678}
     - target: {fileID: 4595890998200786594, guid: 6f79d116b4979c341910ff8607df873b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 10.116808
@@ -8764,6 +8772,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Multitud
       objectReference: {fileID: 0}
+    - target: {fileID: 7733431754374942620, guid: 6f79d116b4979c341910ff8607df873b, type: 3}
+      propertyPath: control
+      value: 
+      objectReference: {fileID: 1914780678}
+    - target: {fileID: 7733431754374942620, guid: 6f79d116b4979c341910ff8607df873b, type: 3}
+      propertyPath: puntuacion
+      value: 
+      objectReference: {fileID: 1847947638}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9947,6 +9963,7 @@ MonoBehaviour:
   BotonP: {fileID: 1770750435}
   BotonR: {fileID: 463662026}
   idPausa: {fileID: 1136702159}
+  guardado: {fileID: 0}
 --- !u!4 &1914780679
 Transform:
   m_ObjectHideFlags: 0
