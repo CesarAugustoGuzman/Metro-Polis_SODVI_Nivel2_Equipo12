@@ -16,6 +16,26 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Cucaracha
       objectReference: {fileID: 0}
+    - target: {fileID: 3231798966762456753, guid: 4c1f5476299315840a7c45baf023014a, type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 7507750399768427078}
+    - target: {fileID: 6083370791283866319, guid: 4c1f5476299315840a7c45baf023014a, type: 3}
+      propertyPath: m_Size.x
+      value: 1.8213867
+      objectReference: {fileID: 0}
+    - target: {fileID: 6083370791283866319, guid: 4c1f5476299315840a7c45baf023014a, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.000000059604645
+      objectReference: {fileID: 0}
+    - target: {fileID: 6083370791283866319, guid: 4c1f5476299315840a7c45baf023014a, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 6083370791283866319, guid: 4c1f5476299315840a7c45baf023014a, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 6680404428110747875, guid: 4c1f5476299315840a7c45baf023014a, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.1505
@@ -56,8 +76,42 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8573438645284291885, guid: 4c1f5476299315840a7c45baf023014a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -3718653510867515332, guid: 4cd0076886122544e9d2d25f133310b4, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2638314799864077207, guid: 4c1f5476299315840a7c45baf023014a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7507750399768427078}
   m_SourcePrefab: {fileID: 100100000, guid: 4c1f5476299315840a7c45baf023014a, type: 3}
+--- !u!1 &2830851256297084007 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2638314799864077207, guid: 4c1f5476299315840a7c45baf023014a, type: 3}
+  m_PrefabInstance: {fileID: 275873433454350320}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &7507750399768427078
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2830851256297084007}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 2a6de46c53a2c164c96b1f566e0412bb, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

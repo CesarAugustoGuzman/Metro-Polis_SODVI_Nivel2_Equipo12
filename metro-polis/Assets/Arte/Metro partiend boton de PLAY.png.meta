@@ -151,11 +151,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 15
-        width: 189
-        height: 93
+        y: 0
+        width: 192
+        height: 108
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -172,12 +172,12 @@ TextureImporter:
       name: Metro partiend boton de PLAY_1
       rect:
         serializedVersion: 2
-        x: 191
-        y: 9
-        width: 1538
-        height: 99
+        x: 192
+        y: 0
+        width: 192
+        height: 108
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -194,12 +194,12 @@ TextureImporter:
       name: Metro partiend boton de PLAY_2
       rect:
         serializedVersion: 2
-        x: 1747
-        y: 15
-        width: 174
-        height: 93
+        x: 384
+        y: 0
+        width: 192
+        height: 108
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -216,12 +216,12 @@ TextureImporter:
       name: Metro partiend boton de PLAY_3
       rect:
         serializedVersion: 2
-        x: 1950
-        y: 62
-        width: 30
-        height: 46
+        x: 576
+        y: 0
+        width: 192
+        height: 108
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -238,12 +238,12 @@ TextureImporter:
       name: Metro partiend boton de PLAY_4
       rect:
         serializedVersion: 2
-        x: 1961
-        y: 15
-        width: 152
-        height: 53
+        x: 768
+        y: 0
+        width: 192
+        height: 108
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -260,12 +260,12 @@ TextureImporter:
       name: Metro partiend boton de PLAY_5
       rect:
         serializedVersion: 2
-        x: 2148
-        y: 15
-        width: 198
-        height: 93
+        x: 960
+        y: 0
+        width: 192
+        height: 108
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -282,12 +282,12 @@ TextureImporter:
       name: Metro partiend boton de PLAY_6
       rect:
         serializedVersion: 2
-        x: 2437
-        y: 50
-        width: 101
-        height: 58
+        x: 1152
+        y: 0
+        width: 192
+        height: 108
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -304,12 +304,12 @@ TextureImporter:
       name: Metro partiend boton de PLAY_7
       rect:
         serializedVersion: 2
-        x: 1968
-        y: 46
-        width: 51
-        height: 13
+        x: 1344
+        y: 0
+        width: 192
+        height: 108
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -322,11 +322,143 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Metro partiend boton de PLAY_8
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 192
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c505177caf2d65943998966fcc72c382
+      internalID: -2094718427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Metro partiend boton de PLAY_9
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 0
+        width: 192
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21c5e85f742240c4eb79e87561258cc0
+      internalID: 655074077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Metro partiend boton de PLAY_10
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 192
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e171a992e7e9252459ddeebb619778e2
+      internalID: 312990527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Metro partiend boton de PLAY_11
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 0
+        width: 192
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e96e4fccf14126f44827c9a51ce00699
+      internalID: -1647737588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Metro partiend boton de PLAY_12
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 192
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7374004d3664fe4183d09f60320cdcc
+      internalID: -1170799889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Metro partiend boton de PLAY_13
+      rect:
+        serializedVersion: 2
+        x: 2496
+        y: 0
+        width: 192
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d060795732995b545a180d9f9a68bcf0
+      internalID: -1437550126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: b7e34ef944e94894ebf8da4de5aaf709
     internalID: 0
     vertices: []
     indices: 
@@ -334,16 +466,24 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":14.0,"y":1.0},"gridSpriteSize":{"x":192.0,"y":108.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Metro partiend boton de PLAY_0: -21411695700666309
       Metro partiend boton de PLAY_1: 6008148826838727436
+      Metro partiend boton de PLAY_10: 312990527
+      Metro partiend boton de PLAY_11: -1647737588
+      Metro partiend boton de PLAY_12: -1170799889
+      Metro partiend boton de PLAY_13: -1437550126
       Metro partiend boton de PLAY_2: 3395641150489518845
       Metro partiend boton de PLAY_3: 8517914656259867176
       Metro partiend boton de PLAY_4: 6151518914530416329
       Metro partiend boton de PLAY_5: 254310736929295288
       Metro partiend boton de PLAY_6: 3108505747173859269
       Metro partiend boton de PLAY_7: 2309489010528947812
+      Metro partiend boton de PLAY_8: -2094718427
+      Metro partiend boton de PLAY_9: 655074077
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

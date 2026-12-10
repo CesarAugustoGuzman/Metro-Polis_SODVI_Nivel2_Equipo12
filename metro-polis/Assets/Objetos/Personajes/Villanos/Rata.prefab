@@ -76,8 +76,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovimientoEnemigos
   distancia: 6.82
   vecindad: 8
-  velo: -5
+  velo: -20
   Player: {fileID: 0}
+  animator: {fileID: 3786587901931423724}
 --- !u!1 &2599512044705196535
 GameObject:
   m_ObjectHideFlags: 0
@@ -90,6 +91,7 @@ GameObject:
   - component: {fileID: 8900313706211055038}
   - component: {fileID: 6840656078610388381}
   - component: {fileID: 1570891192232703957}
+  - component: {fileID: 3786587901931423724}
   m_Layer: 0
   m_Name: Cuerpo
   m_TagString: enemigo
@@ -106,7 +108,7 @@ Transform:
   m_GameObject: {fileID: 2599512044705196535}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -0.043, y: 0.106, z: 0}
   m_LocalScale: {x: 1.301, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -161,7 +163,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 4471805000818483572, guid: 3e9b0af5cf7944f4e9a16a044a6f0e14, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -205,17 +207,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.052147746}
+  m_Offset: {x: -0.00369218, y: 0.0055172443}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 1, y: 0.875}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 0.8957045}
+  m_Size: {x: 0.815322, y: 0.7803745}
   m_EdgeRadius: 0
 --- !u!114 &1570891192232703957
 MonoBehaviour:
@@ -230,6 +232,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Electrificado
   control: {fileID: 0}
+--- !u!95 &3786587901931423724
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2599512044705196535}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: ed47bc6c8f0db054c85514d2b4289cee, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &5491429830482678512
 GameObject:
   m_ObjectHideFlags: 0

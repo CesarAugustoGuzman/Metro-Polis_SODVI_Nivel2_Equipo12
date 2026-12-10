@@ -841,6 +841,8 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: d9995478a80e0c54f8699917dbed5b11, type: 2}
   - m_RefCount: 3
     m_Data: {fileID: 11400000, guid: 6e7156b8ba823c14b954c8ed2070dc7f, type: 2}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
   m_TileSpriteArray:
   - m_RefCount: 1
     m_Data: {fileID: -298344128, guid: 8679e624c0902bb40ac22efc40a31e56, type: 3}
@@ -854,6 +856,8 @@ Tilemap:
     m_Data: {fileID: 792862281, guid: 8679e624c0902bb40ac22efc40a31e56, type: 3}
   - m_RefCount: 3
     m_Data: {fileID: -80430292, guid: 8679e624c0902bb40ac22efc40a31e56, type: 3}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
   m_TileMatrixArray:
   - m_RefCount: 12
     m_Data:
@@ -879,8 +883,8 @@ Tilemap:
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Origin: {x: 0, y: -1, z: 0}
-  m_Size: {x: 113, y: 6, z: 1}
+  m_Origin: {x: -15, y: -3, z: 0}
+  m_Size: {x: 128, y: 8, z: 1}
   m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
   m_TileOrientation: 0
   m_TileOrientationMatrix:
@@ -1987,7 +1991,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 844429336}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
