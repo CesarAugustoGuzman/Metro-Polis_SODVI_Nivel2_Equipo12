@@ -37,6 +37,8 @@ public class MovimientoEnemigos : MonoBehaviour
         {
             //Invertimos la velocidad
             velo = -1 * velo;
+            //Cambiamos la orientacion del personaje
+            transform.localScale = new Vector3(-1* transform.localScale.x,transform.localScale.y,transform.localScale.z);
         }
     }
     void Update()
