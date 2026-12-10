@@ -407,3 +407,4 @@ MonoBehaviour:
   vecindad: 8
   velo: -5
   Player: {fileID: 0}
+  animator: {fileID: 5022485098019146292}

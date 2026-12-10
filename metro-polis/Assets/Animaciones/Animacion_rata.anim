@@ -22,15 +22,15 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: 4471805000818483572, guid: 3e9b0af5cf7944f4e9a16a044a6f0e14, type: 3}
-    - time: 0.2
+    - time: 0.1
       value: {fileID: 2772823172861567407, guid: 3e9b0af5cf7944f4e9a16a044a6f0e14, type: 3}
-    - time: 0.4
+    - time: 0.23333333
       value: {fileID: 4288595397245359344, guid: 3e9b0af5cf7944f4e9a16a044a6f0e14, type: 3}
-    - time: 0.6
+    - time: 0.35
       value: {fileID: 5347678508319457832, guid: 3e9b0af5cf7944f4e9a16a044a6f0e14, type: 3}
-    - time: 0.8
+    - time: 0.48333332
       value: {fileID: 3772993677830523631, guid: 3e9b0af5cf7944f4e9a16a044a6f0e14, type: 3}
-    - time: 1
+    - time: 0.5833333
       value: {fileID: 4471805000818483572, guid: 3e9b0af5cf7944f4e9a16a044a6f0e14, type: 3}
     attribute: m_Sprite
     path: 
@@ -65,7 +65,7 @@ AnimationClip:
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 1.0166667
+    m_StopTime: 0.59999996
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0

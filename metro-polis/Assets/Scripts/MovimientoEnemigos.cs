@@ -21,6 +21,8 @@ public class MovimientoEnemigos : MonoBehaviour
     public Transform Player;
     //Variable que ayuda a que una vez detectado el jugador se mueva perpetuamente el enemigo
     private bool detectado=false;
+    //Variable que contiene el control de animacion
+    public Animator animator;
     void Start()
     {
         //Obtenemos el rigidbody del personaje
@@ -165,11 +167,15 @@ public class MovimientoEnemigos : MonoBehaviour
             Vector2 direccion = (Player.position - transform.position).normalized;
             //Ahora hacemos el vector que representa el movimiento de la cucaracha
             movimiento = new Vector2(direccion.x, 0);
+            //Activamos la animacion
+            animator.SetBool("detect", true);
         }
         else //En caso contrario no hay movimiento
         {
             //Vector que tiene el movimiento del prota
             movimiento = Vector2.zero;
+            //Desactivamos la animacion
+            animator.SetBool("detect", false);
         }
         //Ahora movemos al prota
         rb.MovePosition(rb.position+movimiento*Mathf.Abs(velo)*Time.deltaTime);

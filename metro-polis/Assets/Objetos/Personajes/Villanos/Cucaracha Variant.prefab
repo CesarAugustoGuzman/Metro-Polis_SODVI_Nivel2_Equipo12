@@ -16,6 +16,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Cucaracha
       objectReference: {fileID: 0}
+    - target: {fileID: 3231798966762456753, guid: 4c1f5476299315840a7c45baf023014a, type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 7507750399768427078}
     - target: {fileID: 6083370791283866319, guid: 4c1f5476299315840a7c45baf023014a, type: 3}
       propertyPath: m_Size.x
       value: 1.8213867

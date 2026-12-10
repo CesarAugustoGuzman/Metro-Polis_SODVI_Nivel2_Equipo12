@@ -76,8 +76,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovimientoEnemigos
   distancia: 6.82
   vecindad: 8
-  velo: -5
+  velo: -20
   Player: {fileID: 0}
+  animator: {fileID: 3786587901931423724}
 --- !u!1 &2599512044705196535
 GameObject:
   m_ObjectHideFlags: 0
