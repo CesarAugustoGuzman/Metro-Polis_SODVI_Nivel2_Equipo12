@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Player : MonoBehaviour
@@ -20,6 +21,10 @@ public class Player : MonoBehaviour
     Transform transAux;
     //Variable auxiliar que contiene la posicion en la cual se empieza a mover la camara
     Vector3 puntoMove;
+    // Variable que contiene el sonido de salto
+    public AudioSource saltito;
+    //Variable que contiene el sonido de una moneda
+    public AudioSource moneda;
 
 
     void Start()
@@ -34,26 +39,54 @@ public class Player : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Piso") || collision.gameObject.CompareTag("Plataforma"))
+        //  Verifiquelos que este en una plataforma, el piso o en un obstaculos
+        if (collision.gameObject.CompareTag("Piso") || collision.gameObject.CompareTag("Plataforma")|| collision.gameObject.CompareTag("Obstaculo"))
         {
+            //Autorizamos salto
             salto = true;
         }
         else
         {
+            //Denegamos el salto
             salto=false;
         }
     }
 
     private void OnCollisionExit2D(Collision2D collision)
     {
-        if(collision.gameObject.CompareTag("Piso") || collision.gameObject.CompareTag("Plataforma"))
+        //Verificamos si salimos de el piso o plataforma
+        if(collision.gameObject.CompareTag("Piso") || collision.gameObject.CompareTag("Plataforma")|| collision.gameObject.CompareTag("Obstaculo"))
         {
+            //Denegamos el salto
             salto = false;
+        }
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        // Verificamos que estamos entrando en una moneda
+        if (collision.gameObject.CompareTag("moneda"))
+        {
+            //Ahora hacemos sonar el audio de la moneda
+            moneda.Play();
         }
     }
 
     void Update()
     {
+        ///
+        //Primero verificamos si el personaje esta cayendo
+        //if (rb.linearVelocityY < 0)
+        //{
+            // Si esta cayendo, entonces aumentamos la escala gravitacional
+            //rb.gravityScale = 9.81f;
+        //}
+        //else
+        //{
+            //Si no esta cayendo, entonces la escala la mantenemos como estandar
+            //rb.gravityScale = 1;
+        //}
+       
         //Primero analizamos si solo 1 o 2 estan tocando la pantalla
         if (Input.touchCount == 1)
         {
@@ -119,6 +152,8 @@ public class Player : MonoBehaviour
             //Si cada un toque esta a la derecha y el otro a la izquierda, entonces se da el salto
             if(((posicion1.x<transAux.position.x && transAux.position.x < posicion2.x) || (posicion2.x < transAux.position.x && transAux.position.x<posicion1.x)) && Mathf.Abs(rb.linearVelocityY) < 0.01f&&salto==true)
             {
+                //Iniciamos el sonido de salto
+                saltito.Play();
                 //Cambiamos la velocidad en y
                 rb.linearVelocityY = veloSalto;
                 //Cambiamos la capacidad de salto a false
