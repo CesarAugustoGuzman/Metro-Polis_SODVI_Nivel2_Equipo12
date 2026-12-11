@@ -22,6 +22,8 @@ public class SpawnerWithDistance : MonoBehaviour
     public Transform puntoFinal;
     //Cronometro
     public float cronos=0f;
+    //Variable que contiene el audio que suena 
+    public AudioSource audi;
 
     void Start()
     {
@@ -82,11 +84,9 @@ public class SpawnerWithDistance : MonoBehaviour
             //Modificamos la velocidad
             rbMetro.linearVelocity = Vector2.left * veloMetro;
             //Ponemos el cronometro en 0
-            cronos = 0f;
-            //Obtenemos el componente del audiosourse
-            AudioSource audio= metroActual.GetComponent<AudioSource>();
+            cronos = 0;
             //Ahora reproducimos el audio
-            audio.Play();
+            audi.Play();
         }
     }
 

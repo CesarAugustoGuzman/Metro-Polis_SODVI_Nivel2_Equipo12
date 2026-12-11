@@ -124,6 +124,8 @@ public class MovimientoEnemigos : MonoBehaviour
                     rb.linearVelocityX = 0f;
                     //Invertimos la velocidad
                     velo = -1 * velo;
+                    //Cambimos la orientacion
+                    transform.localScale=new Vector3(-1*transform.localScale.x,transform.localScale.y,transform.localScale.z);
                     // Luego invertimos la velocidad 
                     rb.linearVelocityX = velo;
                     // Ya no se puede hacer mas giros, hasta que se vuelva a la vecindad
@@ -173,14 +175,14 @@ public class MovimientoEnemigos : MonoBehaviour
             if (transform.position.x < Player.position.x)
             {
                 //Si la rata esta detras del jugador, entonces su escala es positiva
-                transform.localScale = new Vector3(transform.localScale.x, transform.localScale.y, Mathf.Abs(transform.localScale.z));
+                transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
             }
             else
             {
                 //Sino, la escala es negativa
                 if (transform.localScale.z > 0)
                 {
-                    transform.localScale = new Vector3(transform.localScale.x,transform.localScale.y,-1*transform.localScale.z);
+                    transform.localScale = new Vector3(-1*transform.localScale.x,transform.localScale.y,transform.localScale.z);
                 }
             }
         }
