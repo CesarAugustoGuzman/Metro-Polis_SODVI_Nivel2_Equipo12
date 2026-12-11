@@ -166,7 +166,7 @@ public class MovimientoEnemigos : MonoBehaviour
             //Calculamos el vector direccion donde ira la rata
             Vector2 direccion = (Player.position - transform.position).normalized;
             //Ahora hacemos el vector que representa el movimiento de la cucaracha
-            movimiento = new Vector2(direccion.x, 0);
+            movimiento = new Vector2(direccion.x, direccion.y);
             //Activamos la animacion
             animator.SetBool("detect", true);
         }

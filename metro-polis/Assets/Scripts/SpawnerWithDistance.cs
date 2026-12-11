@@ -34,11 +34,11 @@ public class SpawnerWithDistance : MonoBehaviour
         //Primero tomamos el tiempo con el cronometro
         cronos += Time.deltaTime;
         //Aumentamos la velocidad
-        float velAumento = veloMetro + (0.5f * Time.deltaTime);
+        float velAumento = veloMetro - (0.5f * Time.deltaTime);
         //Disminucion de tiempo en el cual aparece y aparece
         float timeDismi= timeMetro-(0.5f*Time.deltaTime);
         //Cambiamos la velocidad
-        veloMetro = Mathf.Min(velAumento,maxVelo);
+        veloMetro = Mathf.Max(velAumento,maxVelo);
         //Cambiamos el tiempo de aparicion
         timeMetro = Mathf.Max(timeDismi, minTime);
         //Llamamos a la aparicion
@@ -62,8 +62,11 @@ public class SpawnerWithDistance : MonoBehaviour
                 Sp = false;
             }
         }
-        //Llamamos a destroy por si ya se llega a destruir el metro
-        DestruccionMetro(); 
+        if (metroActual != null)
+        {
+            //Llamamos a destroy por si ya se llega a destruir el metro
+            DestruccionMetro();
+        }
 
     }
 
@@ -80,6 +83,10 @@ public class SpawnerWithDistance : MonoBehaviour
             rbMetro.linearVelocity = Vector2.left * veloMetro;
             //Ponemos el cronometro en 0
             cronos = 0f;
+            //Obtenemos el componente del audiosourse
+            AudioSource audio= metroActual.GetComponent<AudioSource>();
+            //Ahora reproducimos el audio
+            audio.Play();
         }
     }
 
