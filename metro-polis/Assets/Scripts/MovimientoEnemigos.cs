@@ -169,6 +169,20 @@ public class MovimientoEnemigos : MonoBehaviour
             movimiento = new Vector2(direccion.x, direccion.y);
             //Activamos la animacion
             animator.SetBool("detect", true);
+            //Verificamos donde esta la rata con respecto al jugador
+            if (transform.position.x < Player.position.x)
+            {
+                //Si la rata esta detras del jugador, entonces su escala es positiva
+                transform.localScale = new Vector3(transform.localScale.x, transform.localScale.y, Mathf.Abs(transform.localScale.z));
+            }
+            else
+            {
+                //Sino, la escala es negativa
+                if (transform.localScale.z > 0)
+                {
+                    transform.localScale = new Vector3(transform.localScale.x,transform.localScale.y,-1*transform.localScale.z);
+                }
+            }
         }
         else //En caso contrario no hay movimiento
         {

@@ -22,6 +22,8 @@ public class ContadorPuntos : MonoBehaviour
         {
             //Hacemos que suene el efecto de la maoneda
             monedita.Play();
+            //Convertimos loa puntos
+            puntos=int.Parse(puntuacion.text);
             // Sumamos cinco puntos
             puntos += 5;
             // Cambiamos el texto que contiene la puntuacion
